@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-100 text-slate-800 antialiased overflow-hidden select-none font-sans;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Custom SketchUp style viewport grid & cursor styles */
+.sketchup-canvas {
+  background: radial-gradient(circle at center, #f4f6f8 0%, #dbe0e6 100%);
+}
+
+.sketchup-cursor-select { cursor: default; }
+.sketchup-cursor-pushpull { cursor: n-resize; }
+.sketchup-cursor-move { cursor: move; }
+.sketchup-cursor-orbit { cursor: grab; }
+.sketchup-cursor-pan { cursor: grabbing; }
+.sketchup-cursor-tape { cursor: crosshair; }
+.sketchup-cursor-paint { cursor: cell; }
+
+/* Custom scrollbars for SketchUp side panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
